@@ -1,0 +1,52 @@
+{
+  "name": "chistiq-extension-pack",
+  "displayName": "Chistiq Extension Pack",
+  "description": "A curated collection of extensions published by Chistiq for Visual Studio Code.",
+  "version": "0.1.0",
+  "packageManager": "npm@10.8.2",
+  "publisher": "chistiq",
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.106.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "keywords": [
+    "chistiq",
+    "extension pack",
+    "visual studio code",
+    "vscode",
+    "developer tools",
+    "ai coding agent",
+    "ai coding assistant",
+    "workspace intelligence",
+    "codebase search",
+    "code review",
+    "copilot",
+    "claude",
+    "gemini",
+    "openai",
+    "ollama",
+    "openrouter"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chistiq/chistiq-pack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chistiq/chistiq-pack/issues"
+  },
+  "homepage": "https://chistiq.com/",
+  "extensionPack": [
+    "rapidkit.rapidkit-vscode"
+  ],
+  "scripts": {
+    "package": "npx --yes @vscode/vsce@3.9.2 package"
+  }
+}
