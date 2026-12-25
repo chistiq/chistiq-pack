@@ -1,8 +1,8 @@
 {
   "name": "chistiq-extension-pack",
   "displayName": "Chistiq Extension Pack",
-  "description": "A curated collection of extensions published by Chistiq for Visual Studio Code.",
-  "version": "0.1.0",
+  "description": "Install Workspai for VS Code in one step with Chistiq's official extension pack.",
+  "version": "0.1.1",
   "packageManager": "npm@10.8.2",
   "publisher": "chistiq",
   "icon": "media/icon.png",
@@ -24,16 +24,9 @@
     "vscode",
     "developer tools",
     "ai coding agent",
-    "ai coding assistant",
     "workspace intelligence",
     "codebase search",
-    "code review",
-    "copilot",
-    "claude",
-    "gemini",
-    "openai",
-    "ollama",
-    "openrouter"
+    "code review"
   ],
   "repository": {
     "type": "git",
